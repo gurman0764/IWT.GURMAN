@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Accessible Page</title>
+<style>
+body { font-family: Arial; font-size: 18px; }
+header { background-color: darkblue; color: white; padding: 10px; }
+a:focus, input:focus, select:focus, button:focus { outline: 3px solid orange; }
+nav a { color: white; margin-right: 15px; }
+</style>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<header>
+<h1>Student Portal</h1>
+<nav>
+<a href="#main">Home</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<h2>Campus Notice Board</h2>
+<img src="campus.png" alt="College building" width="300">
+<form id="contact">
+<h3>Contact Us</h3>
+<label for="name">Name:</label><br>
+<input type="text" id="name" required><br><br>
+<label for="email">Email:</label><br>
+<input type="email" id="email"><br><br>
+<label for="type">Query Type:</label><br>
+<select id="type">
+<option>Fees</option>
+<option>Exams</option>
+</select><br><br>
+<button type="submit">Send</button>
+</form>
+</main>
+</body>
+</html>

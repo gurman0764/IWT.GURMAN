@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body { font-family: Arial; background-color: #f2f2f2; margin: 0; }
+nav { background-color: black; padding: 10px; }
+nav a { color: white; margin-right: 20px; text-decoration: none; }
+nav a:hover { color: yellow; }
+.box { background-color: white; margin: 15px; padding: 15px; border: 1px solid gray; }
+button { background-color: darkred; color: white; padding: 8px 15px; border: none; }
+#msg { color: green; font-weight: bold; }
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#results">Results</a>
+<a href="#feedback">Feedback</a>
+</nav>
+<div class="box" id="home">
+<h2>Welcome to Student Portal</h2>
+<p>Check your courses and results here.</p>
+</div>
+<div class="box" id="courses">
+<h2>Courses</h2>
+<p>Web Technologies, C Programming, Mathematics</p>
+<button>View Courses</button>
+</div>
+<div class="box" id="results">
+<h2>Results</h2>
+<p>Mid-term results are available.</p>
+<button>View Results</button>
+</div>
+<div class="box" id="feedback">
+<h2>Feedback</h2>
+<textarea id="fb" rows="3" cols="40"></textarea><br><br>
+<button id="send" onclick="document.getElementById('msg').innerHTML = 'Thank you for your feedback!'">Submit</button>
+<p id="msg"></p>
+</div>
+</body>
+</html>

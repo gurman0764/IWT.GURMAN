@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+<style>
+/* Pseudo-classes */
+a:hover { color: white; background-color: red; }
+input:focus { background-color: lightyellow; }
+li:first-child { color: blue; }
+li:last-child { color: green; }
+tr:nth-child(even) { background-color: lightgray; }
+/* Pseudo-elements */
+.quote::before { content: "\" "; color: red; font-size: 25px; }
+.quote::after { content: " \""; color: red; font-size: 25px; }
+.required::after { content: " *"; color: red; }
+p::first-letter { font-size: 30px; color: blue; }
+</style>
+</head>
+<body>
+<h2>Pseudo-classes</h2>
+<a href="#">Move mouse on this link</a><br><br>
+<input type="text" placeholder="Click here"><br>
+<ul>
+<li>First item</li>
+<li>Second item</li>
+<li>Last item</li>
+</ul>
+<table border="1">
+<tr><td>HTML</td><td>45</td></tr>
+<tr><td>CSS</td><td>48</td></tr>
+<tr><td>C</td><td>44</td></tr>
+</table>
+<h2>Pseudo-elements</h2>
+<p class="quote">Practice makes a man perfect</p>
+<label class="required">Email</label>
+<p>The first letter of this paragraph is styled using CSS.</p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<style>
+body { font-family: Arial; margin: 0; }
+h1 { background-color: darkred; color: white; text-align: center; padding: 3vh 0; }
+.news {
+width: 30%;
+margin: 1.5%;
+padding: 10px;
+background-color: lightgray;
+float: left;
+box-sizing: border-box;
+}
+/* Tablet */
+@media (max-width: 900px) {
+.news { width: 46%; }
+}
+/* Mobile */
+@media (max-width: 600px) {
+.news { width: 100%; margin: 5px 0; }
+}
+</style>
+</head>
+<body>
+<h1>Daily News</h1>
+<div class="news"><h3>Sports</h3><p>Local team wins the match.</p></div>
+<div class="news"><h3>Technology</h3><p>New apps are launched.</p></div>
+<div class="news"><h3>Education</h3><p>Web labs start in college.</p></div>
+<div class="news"><h3>Health</h3><p>Exercise daily to stay fit.</p></div>
+<div class="news"><h3>Business</h3><p>Start-ups are growing.</p></div>
+<div class="news"><h3>Weather</h3><p>Sky will be clear today.</p></div>
+</body>
+</html>

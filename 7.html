@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+</head>
+<body>
+<h2>Student Registration</h2>
+16
+<form action="#" method="post">
+<label for="name">Name:</label>
+<input id="name" name="name" type="text" required minlength="3"
+maxlength="50" autocomplete="name">
+<br><br>
+<label for="email">Email:</label>
+<input id="email" name="email" type="email" required maxlength="254"
+autocomplete="email">
+<br><br>
+<label for="phone">Phone:</label>
+<input id="phone" name="phone" type="tel" pattern="[0-9]{10}" title="Enter
+exactly 10 digits" required maxlength="10" autocomplete="tel">
+<br><br>
+<label for="age">Age:</label>
+<input id="age" name="age" type="number" min="16" max="30" step="1"
+required>
+<br><br>
+<label for="password">Password:</label>
+<input id="password" name="password" type="password" minlength="8"
+maxlength="15" required autocomplete="new-password">
+<br><br>
+<input type="submit" value="Register">
+</form>
+</body>
+17
+</html>
