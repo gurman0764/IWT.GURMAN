@@ -20,7 +20,7 @@
     .card img { height: 200px; object-fit: cover; }
     .price { color: #198754; font-weight: bold; font-size: 20px; }
 
-    /* Thank-you message: hidden until the form is submitted (URL ends with #thanks) */
+   
     #thanks { display: none; }
     #thanks:target { display: block; }
   </style>
@@ -158,7 +158,7 @@
     <div class="row justify-content-center">
       <div class="col-md-6">
 
-        <!-- Thank-you message (shown only after submitting the form) -->
+       
         <div id="thanks" class="alert alert-success text-center">
           <b>Thank you!</b> We will call you soon.
         </div>
@@ -168,7 +168,7 @@
             <h5 class="mb-0">Enquire About a Car</h5>
           </div>
 
-          <!-- method="get" + action="#thanks" avoids the 405 error and shows the message above -->
+         
           <form class="card-body" action="#thanks" method="get">
             <label class="form-label" for="userName">Your Name</label>
             <input type="text" id="userName" name="name" class="form-control mb-3" placeholder="Enter your name" required>
